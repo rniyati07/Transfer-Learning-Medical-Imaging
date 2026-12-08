@@ -1,0 +1,217 @@
+{
+  "audit_input_sha256": {
+    "audited_manifest_sha256": "15f561af60d4a21c8bb0cf3ec33f07c407722e9aa663fe9ccf4f2034d8a3357f",
+    "inventory_sha256": "26a4b53f2adb79e45004952cc9aa88a5a12e0a111631241d1760e5e6189a3072",
+    "metadata_sha256": "06aee5e603d313ba69de38263053c792a1dff030eb9c44a96ceb477ceefb99a5",
+    "reference_sha256": "fafe916c6a97c4d6c6de3c7c93eae1f7eb601680692c25ea82c8ef595fca73c7",
+    "review_sha256": "935b56627daec7ddc4fc360b235a06de20275e444db564a05e944c8bd08cd0ef"
+  },
+  "audit_provenance": {
+    "dataset": "HAM10000",
+    "paper": "https://doi.org/10.1038/sdata.2018.161",
+    "source": "https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000"
+  },
+  "audit_summary_sha256": "bc95590124f814b6417b70b1127fe68c10266e16dfa15a4687801efe7772e021",
+  "checks": {
+    "all_classes_present": true,
+    "complete_coverage": true,
+    "exact_excluded_sources_reconciled": 2,
+    "pairwise_overlap_counts": {
+      "train_vs_test": {
+        "file_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "lesion_id": 0,
+        "pixel_sha256": 0
+      },
+      "train_vs_val": {
+        "file_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "lesion_id": 0,
+        "pixel_sha256": 0
+      },
+      "val_vs_test": {
+        "file_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "lesion_id": 0,
+        "pixel_sha256": 0
+      }
+    },
+    "published_pair_violations": 0,
+    "published_pairs_checked": 18,
+    "regeneration_byte_identical": true,
+    "retained_file_hashes_checked": 10013
+  },
+  "class_mapping_sha256": "331c1e70295a1c7bb928a1c5256ed5d97677bb8f1ed4683b4d1ea3f5b3ff22d5",
+  "distribution_review": {
+    "overall_image_allocation_threshold_pp": 3,
+    "per_class_image_allocation_threshold_pp": 10,
+    "warnings": []
+  },
+  "eda_summary_sha256": "a36b00b470737305b19068d885d24cd96c7b78f2feead2ec7d5023d25c077143",
+  "figure": "results/figures/split_01_class_distribution.png",
+  "figure_sha256": "0ebb19403096bb7ec4b6e88586f6ac139f73b063b203bf4565c9c6fa3a25cec2",
+  "limitations": [
+    "No patient-level disjointness claim",
+    "Unknown duplicates may remain",
+    "Group stratification approximates image ratios"
+  ],
+  "manifest_sha256": {
+    "test": "7178bb420b3a68b7a707e02be0988faa27d4f47db787aeabc8ecfac7e76fd478",
+    "train": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af",
+    "val": "77a9a2e7827fb541adfce24aa2254364496c679811a13722532b51cbcf167ea9"
+  },
+  "pandas_version": "2.3.3",
+  "policy": "Sorted resolved group IDs; stratified 70:30 then 50:50 remainder; no image-level reshuffling",
+  "resolved_groups": 7452,
+  "retained_images": 10013,
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "splits": {
+    "test": {
+      "class_group_counts": {
+        "akiec": 35,
+        "bcc": 49,
+        "bkl": 108,
+        "df": 11,
+        "mel": 92,
+        "nv": 809,
+        "vasc": 14
+      },
+      "class_image_allocation_deviation_pp": {
+        "akiec": -0.62691131498471,
+        "bcc": 0.17509727626459082,
+        "bkl": 1.1965423111919922,
+        "df": 2.391304347826087,
+        "mel": -1.0736747529200341,
+        "nv": 0.008205281217366078,
+        "vasc": -2.3239436619718306
+      },
+      "class_image_allocation_ratios": {
+        "akiec": 0.1437308868501529,
+        "bcc": 0.1517509727626459,
+        "bkl": 0.16196542311191992,
+        "df": 0.17391304347826086,
+        "mel": 0.13926325247079965,
+        "nv": 0.15008205281217366,
+        "vasc": 0.1267605633802817
+      },
+      "class_image_counts": {
+        "akiec": 47,
+        "bcc": 78,
+        "bkl": 178,
+        "df": 20,
+        "mel": 155,
+        "nv": 1006,
+        "vasc": 18
+      },
+      "group_ratio": 0.15002683843263553,
+      "groups": 1118,
+      "image_ratio": 0.15000499350843902,
+      "image_ratio_deviation_pp": 0.0004993508439021799,
+      "images": 1502,
+      "lesions": 1121,
+      "target_ratio": 0.15
+    },
+    "train": {
+      "class_group_counts": {
+        "akiec": 159,
+        "bcc": 229,
+        "bkl": 505,
+        "df": 51,
+        "mel": 430,
+        "nv": 3773,
+        "vasc": 69
+      },
+      "class_image_allocation_deviation_pp": {
+        "akiec": 1.5596330275229442,
+        "bcc": 1.0116731517509803,
+        "bkl": -1.1191992720655075,
+        "df": -1.304347826086949,
+        "mel": 1.4285714285714346,
+        "nv": -0.2998657317618947,
+        "vasc": 5.3521126760563416
+      },
+      "class_image_allocation_ratios": {
+        "akiec": 0.7155963302752294,
+        "bcc": 0.7101167315175098,
+        "bkl": 0.6888080072793449,
+        "df": 0.6869565217391305,
+        "mel": 0.7142857142857143,
+        "nv": 0.697001342682381,
+        "vasc": 0.7535211267605634
+      },
+      "class_image_counts": {
+        "akiec": 234,
+        "bcc": 365,
+        "bkl": 757,
+        "df": 79,
+        "mel": 795,
+        "nv": 4672,
+        "vasc": 107
+      },
+      "group_ratio": 0.6999463231347289,
+      "groups": 5216,
+      "image_ratio": 0.6999900129831219,
+      "image_ratio_deviation_pp": -0.0009987016878043598,
+      "images": 7009,
+      "lesions": 5227,
+      "target_ratio": 0.7
+    },
+    "val": {
+      "class_group_counts": {
+        "akiec": 34,
+        "bcc": 49,
+        "bkl": 108,
+        "df": 11,
+        "mel": 92,
+        "nv": 809,
+        "vasc": 15
+      },
+      "class_image_allocation_deviation_pp": {
+        "akiec": -0.9327217125382259,
+        "bcc": -1.1867704280155627,
+        "bkl": -0.077343039126479,
+        "df": -1.0869565217391297,
+        "mel": -0.35489667565139216,
+        "nv": 0.29166045054453416,
+        "vasc": -3.028169014084507
+      },
+      "class_image_allocation_ratios": {
+        "akiec": 0.14067278287461774,
+        "bcc": 0.13813229571984437,
+        "bkl": 0.1492265696087352,
+        "df": 0.1391304347826087,
+        "mel": 0.14645103324348607,
+        "nv": 0.15291660450544534,
+        "vasc": 0.11971830985915492
+      },
+      "class_image_counts": {
+        "akiec": 46,
+        "bcc": 71,
+        "bkl": 164,
+        "df": 16,
+        "mel": 163,
+        "nv": 1025,
+        "vasc": 17
+      },
+      "group_ratio": 0.15002683843263553,
+      "groups": 1118,
+      "image_ratio": 0.15000499350843902,
+      "image_ratio_deviation_pp": 0.0004993508439021799,
+      "images": 1502,
+      "lesions": 1122,
+      "target_ratio": 0.15
+    }
+  },
+  "stage": "3_group_partitioning",
+  "status": "PASSED",
+  "target_ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "val": 0.15
+  },
+  "test_policy": "Training and model selection use train/val only; test evaluation reserved for Phase 10."
+}
