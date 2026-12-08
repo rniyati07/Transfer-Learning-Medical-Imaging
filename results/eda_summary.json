@@ -1,0 +1,144 @@
+{
+  "source_images": 10015,
+  "retained_images": 10013,
+  "excluded_images": 2,
+  "original_class_counts": {
+    "akiec": 327,
+    "bcc": 514,
+    "bkl": 1099,
+    "df": 115,
+    "mel": 1113,
+    "nv": 6705,
+    "vasc": 142
+  },
+  "retained_class_counts": {
+    "akiec": 327,
+    "bcc": 514,
+    "bkl": 1099,
+    "df": 115,
+    "mel": 1113,
+    "nv": 6703,
+    "vasc": 142
+  },
+  "lesion_class_counts": {
+    "akiec": 228,
+    "bcc": 327,
+    "bkl": 727,
+    "df": 73,
+    "mel": 614,
+    "nv": 5403,
+    "vasc": 98
+  },
+  "group_class_counts": {
+    "akiec": 228,
+    "bcc": 327,
+    "bkl": 721,
+    "df": 73,
+    "mel": 614,
+    "nv": 5391,
+    "vasc": 98
+  },
+  "resolved_groups": 7452,
+  "original_lesion_ids": 7470,
+  "images_per_group_mean": 1.343666129898014,
+  "max_group_size": 6,
+  "singleton_groups": 5484,
+  "multi_image_groups": 1968,
+  "group_size_distribution": {
+    "1": 5484,
+    "2": 1433,
+    "3": 491,
+    "4": 34,
+    "5": 6,
+    "6": 4
+  },
+  "majority_to_minority_ratio": 58.28695652173913,
+  "original_missing_values": {
+    "age": 57,
+    "dx": 0,
+    "dx_type": 0,
+    "image_id": 0,
+    "lesion_id": 0,
+    "localization": 0,
+    "sex": 0
+  },
+  "retained_missing_values": {
+    "age": 57,
+    "dx": 0,
+    "dx_type": 0,
+    "image_id": 0,
+    "lesion_id": 0,
+    "localization": 0,
+    "sex": 0
+  },
+  "retained_metadata_distributions": {
+    "sex": {
+      "male": 5405,
+      "female": 4551,
+      "unknown": 57
+    },
+    "localization": {
+      "back": 2191,
+      "lower extremity": 2077,
+      "trunk": 1404,
+      "upper extremity": 1118,
+      "abdomen": 1022,
+      "face": 745,
+      "chest": 406,
+      "foot": 319,
+      "unknown": 234,
+      "neck": 168,
+      "scalp": 128,
+      "hand": 90,
+      "ear": 56,
+      "genital": 48,
+      "acral": 7
+    },
+    "dx_type": {
+      "histo": 5338,
+      "follow_up": 3704,
+      "consensus": 902,
+      "confocal": 69
+    }
+  },
+  "age_summary": {
+    "count": 9956.0,
+    "mean": 51.86822016874247,
+    "std": 16.96733975225187,
+    "min": 0.0,
+    "25%": 40.0,
+    "50%": 50.0,
+    "75%": 65.0,
+    "max": 85.0
+  },
+  "image_dimensions": {
+    "600x450": 10013
+  },
+  "stage": "2D_eda",
+  "status": "PASSED",
+  "metadata_sha256": "06aee5e603d313ba69de38263053c792a1dff030eb9c44a96ceb477ceefb99a5",
+  "audited_manifest_sha256": "15f561af60d4a21c8bb0cf3ec33f07c407722e9aa663fe9ccf4f2034d8a3357f",
+  "seed": 42,
+  "figure_files": [
+    "results/figures/eda_01_class_distribution.png",
+    "results/figures/eda_02_group_distribution.png",
+    "results/figures/eda_03_group_sizes.png",
+    "results/figures/eda_04_metadata.png",
+    "results/figures/eda_05_class_examples.png",
+    "results/figures/eda_06_audit_reconciliation.png"
+  ],
+  "representative_image_ids": [
+    "ISIC_0030375",
+    "ISIC_0029951",
+    "ISIC_0029217",
+    "ISIC_0031309",
+    "ISIC_0033299",
+    "ISIC_0033540",
+    "ISIC_0033565"
+  ],
+  "limitations": [
+    "Metadata distributions are image-level, not patient-level",
+    "Pre-split descriptive EDA only; not used for tuning",
+    "No clinical diagnosis inferred from examples"
+  ]
+}

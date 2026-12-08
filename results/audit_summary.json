@@ -1,0 +1,42 @@
+{
+  "stage": "2C_duplicate_resolution",
+  "status": "RESOLVED_PENDING_EDA_AND_FINAL_VERIFICATION",
+  "source_rows": 10015,
+  "retained_images": 10013,
+  "excluded_images": 2,
+  "exact_duplicate_exclusions": 2,
+  "quarantined_images": 0,
+  "conflicting_groups": 0,
+  "unresolved_groups": 0,
+  "retained_lesions": 7470,
+  "resolved_groups": 7452,
+  "published_pairs": 18,
+  "confirmed_pairs": 18,
+  "unresolved_pairs": 0,
+  "class_counts": {
+    "nv": 6703,
+    "mel": 1113,
+    "bkl": 1099,
+    "bcc": 514,
+    "akiec": 327,
+    "vasc": 142,
+    "df": 115
+  },
+  "metadata_sha256": "06aee5e603d313ba69de38263053c792a1dff030eb9c44a96ceb477ceefb99a5",
+  "inventory_sha256": "26a4b53f2adb79e45004952cc9aa88a5a12e0a111631241d1760e5e6189a3072",
+  "reference_sha256": "fafe916c6a97c4d6c6de3c7c93eae1f7eb601680692c25ea82c8ef595fca73c7",
+  "review_sha256": "935b56627daec7ddc4fc360b235a06de20275e444db564a05e944c8bd08cd0ef",
+  "audited_manifest_sha256": "15f561af60d4a21c8bb0cf3ec33f07c407722e9aa663fe9ccf4f2034d8a3357f",
+  "provenance": {
+    "dataset": "HAM10000",
+    "source": "https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000",
+    "paper": "https://doi.org/10.1038/sdata.2018.161"
+  },
+  "duplicate_reference": "https://github.com/kakumarabhishek/Corrected-Skin-Image-Datasets/blob/main/DermaMNIST/HAM10000_DuplicateConfirmation/AnalysesOutputFiles/newly_discovered_duplicates.csv",
+  "limitations": [
+    "No patient-level separation claim",
+    "Unknown duplicates may remain",
+    "Published pairs reviewed against local release"
+  ],
+  "raw_files_deleted": false
+}

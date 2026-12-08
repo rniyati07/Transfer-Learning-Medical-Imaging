@@ -1,0 +1,46 @@
+{
+  "stage": "2B_integrity_only",
+  "status": "REVIEW_REQUIRED",
+  "metadata_sha256": "06aee5e603d313ba69de38263053c792a1dff030eb9c44a96ceb477ceefb99a5",
+  "metadata_rows": 10015,
+  "unique_image_ids": 10015,
+  "unique_lesion_ids": 7470,
+  "jpeg_files": 10015,
+  "readable_rgb_images": 10015,
+  "integrity_ok_rows": 10015,
+  "flagged_rows": 0,
+  "class_counts": {
+    "nv": 6705,
+    "mel": 1113,
+    "bkl": 1099,
+    "bcc": 514,
+    "akiec": 327,
+    "vasc": 142,
+    "df": 115
+  },
+  "missing_values": {
+    "lesion_id": 0,
+    "image_id": 0,
+    "dx": 0,
+    "dx_type": 0,
+    "age": 57,
+    "sex": 0,
+    "localization": 0
+  },
+  "issue_counts": {
+    "duplicate_file_sha256": 2,
+    "duplicate_pixel_sha256": 2
+  },
+  "blocking_issue_count": 0,
+  "duplicate_hash_group_counts": {
+    "file_sha256": 2,
+    "pixel_sha256": 2
+  },
+  "known_cross_lesion_duplicate_review": "PENDING_PHASE_2C",
+  "final_retained_count": null,
+  "provenance": {
+    "dataset": "HAM10000",
+    "source": "https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000",
+    "paper": "https://doi.org/10.1038/sdata.2018.161"
+  }
+}
