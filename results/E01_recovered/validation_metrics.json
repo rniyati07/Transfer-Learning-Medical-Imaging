@@ -1,0 +1,168 @@
+{
+  "images": 1502,
+  "accuracy": 0.7543275632490013,
+  "macro_f1": 0.45954361821999934,
+  "balanced_accuracy": 0.4581904335048108,
+  "macro_ovr_auc": 0.9023521154592716,
+  "auc_undefined_reason": null,
+  "per_class": {
+    "akiec": {
+      "precision": 0.2727272727272727,
+      "recall": 0.32608695652173914,
+      "f1": 0.297029702970297,
+      "support": 46,
+      "ovr_auc": 0.9105799092212136
+    },
+    "bcc": {
+      "precision": 0.37681159420289856,
+      "recall": 0.36619718309859156,
+      "f1": 0.37142857142857144,
+      "support": 71,
+      "ovr_auc": 0.9155028001692898
+    },
+    "bkl": {
+      "precision": 0.4968152866242038,
+      "recall": 0.47560975609756095,
+      "f1": 0.48598130841121495,
+      "support": 164,
+      "ovr_auc": 0.8592046738853039
+    },
+    "df": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 16,
+      "ovr_auc": 0.8686911170928666
+    },
+    "mel": {
+      "precision": 0.518796992481203,
+      "recall": 0.4233128834355828,
+      "f1": 0.46621621621621623,
+      "support": 163,
+      "ovr_auc": 0.8700706048374165
+    },
+    "nv": {
+      "precision": 0.8711484593837535,
+      "recall": 0.9102439024390244,
+      "f1": 0.8902671755725191,
+      "support": 1025,
+      "ovr_auc": 0.9037050672393516
+    },
+    "vasc": {
+      "precision": 0.7058823529411765,
+      "recall": 0.7058823529411765,
+      "f1": 0.7058823529411765,
+      "support": 17,
+      "ovr_auc": 0.9887106357694593
+    }
+  },
+  "confusion_matrix": [
+    [
+      15,
+      14,
+      6,
+      0,
+      4,
+      7,
+      0
+    ],
+    [
+      10,
+      26,
+      15,
+      0,
+      9,
+      11,
+      0
+    ],
+    [
+      15,
+      8,
+      78,
+      0,
+      19,
+      43,
+      1
+    ],
+    [
+      2,
+      4,
+      4,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      4,
+      3,
+      19,
+      0,
+      69,
+      68,
+      0
+    ],
+    [
+      9,
+      12,
+      35,
+      0,
+      32,
+      933,
+      4
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      3,
+      12
+    ]
+  ],
+  "status": "PASSED",
+  "experiment": "E01",
+  "batch_size": 32,
+  "best_epoch": 18,
+  "epochs_completed": 23,
+  "selected_val_macro_f1": 0.4595436182199993,
+  "validation_loss": 0.7120289206504822,
+  "fit_seconds": null,
+  "checkpoint_reloaded": true,
+  "reload_prediction_max_abs_diff": 0.0,
+  "parameters": {
+    "total": 111335,
+    "trainable": 110887,
+    "non_trainable": 448
+  },
+  "checkpoint_sha256": "0605ce4994deb6ee46bec9534b3799cf590da71747ee46c84fb02ee946b232cd",
+  "input_sha256": {
+    "src/preprocessing.py": "29f8fa0d46bc26ad2c066a3a6c374d7593eef0d4bcce16b8a752a2a475f48a93",
+    "src/data_pipeline.py": "a455b1ad4fae16af2ac8a164bb81eb1ac9c122ecffb6f182545d09e519d588f7",
+    "src/models.py": "a5084059ae9c1be018988ffe050c21f69734feacc84730175a3ab958a4a4f900",
+    "src/training.py": "74305f8747c5d42634dc3fb64c1bb7be4a7bfa70a7d9164029b24efd5fcaa387",
+    "src/evaluation.py": "7d2ea7641b0762ce1ee117b6c260f9dc9fd7c9ddb549135f417c491e455c8202",
+    "scripts/train.py": "c16709227ddc94c3dfa7636092c29e641f03059262e04364d645b4e6dbf3709e",
+    "config/training.json": "b0b85728f4ce5ca67c7e32556b9c710fb27c8d2d828ac4b2ec235e0d67d6ed66",
+    "config/pipeline.json": "ed7d7c720fcbdd184e9be1c810ed0f5775e7a44cd9b9c0efa22684a00d2e9f94",
+    "results/preprocessing_config.json": "0aa485efa29af7dd10f3eadd6197000463b26dcd43e92380feb3e920fe0cbb16",
+    "data/manifests/class_mapping.json": "331c1e70295a1c7bb928a1c5256ed5d97677bb8f1ed4683b4d1ea3f5b3ff22d5",
+    "data/manifests/split_summary.json": "3da93a922839906985e9877e59d9f0eb123943f2db00299e903d6a3f1c825227",
+    "data/manifests/train.csv": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af",
+    "data/manifests/val.csv": "77a9a2e7827fb541adfce24aa2254364496c679811a13722532b51cbcf167ea9"
+  },
+  "test_loader_called": false,
+  "recovery": {
+    "interrupted_after_epoch": 18,
+    "resumed_from_epoch": 19,
+    "source_checkpoint_sha256": "0605ce4994deb6ee46bec9534b3799cf590da71747ee46c84fb02ee946b232cd",
+    "source_history_sha256": "17362924b22c8263c156840d4241980e7fe66d85e0f5b132eb12bdb0814ee4f9",
+    "optimizer_iterations_restored": 3960,
+    "starting_learning_rate": 0.00025,
+    "recovery_script_sha256": "d4b07b0941caddd17cc986ec442dbe61e77fd158ac724dcff5ee49abcb071dbd",
+    "original_fit_seconds": null,
+    "resumed_fit_seconds": 1054.1330485160006,
+    "limitation": "Shuffle, augmentation and dropout RNG state not exactly restored; not an uninterrupted run."
+  }
+}

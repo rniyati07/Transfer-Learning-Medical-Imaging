@@ -1,0 +1,96 @@
+{
+  "experiment": "E01",
+  "status": "PASSED",
+  "seed": 42,
+  "batch_size": 32,
+  "smoke": false,
+  "training_policy": {
+    "seed": 42,
+    "baseline": {
+      "architecture": "custom_cnn",
+      "max_epochs": 25,
+      "learning_rate": 0.001,
+      "preprocessing": "standard",
+      "class_weighting": false
+    },
+    "early_stopping_patience": 5,
+    "lr_reduction_patience": 2,
+    "lr_reduction_factor": 0.5,
+    "min_learning_rate": 1e-07,
+    "monitor": "val_macro_f1",
+    "mode": "max"
+  },
+  "input_sha256": {
+    "src/preprocessing.py": "29f8fa0d46bc26ad2c066a3a6c374d7593eef0d4bcce16b8a752a2a475f48a93",
+    "src/data_pipeline.py": "a455b1ad4fae16af2ac8a164bb81eb1ac9c122ecffb6f182545d09e519d588f7",
+    "src/models.py": "a5084059ae9c1be018988ffe050c21f69734feacc84730175a3ab958a4a4f900",
+    "src/training.py": "74305f8747c5d42634dc3fb64c1bb7be4a7bfa70a7d9164029b24efd5fcaa387",
+    "src/evaluation.py": "7d2ea7641b0762ce1ee117b6c260f9dc9fd7c9ddb549135f417c491e455c8202",
+    "scripts/train.py": "c16709227ddc94c3dfa7636092c29e641f03059262e04364d645b4e6dbf3709e",
+    "config/training.json": "b0b85728f4ce5ca67c7e32556b9c710fb27c8d2d828ac4b2ec235e0d67d6ed66",
+    "config/pipeline.json": "ed7d7c720fcbdd184e9be1c810ed0f5775e7a44cd9b9c0efa22684a00d2e9f94",
+    "results/preprocessing_config.json": "0aa485efa29af7dd10f3eadd6197000463b26dcd43e92380feb3e920fe0cbb16",
+    "data/manifests/class_mapping.json": "331c1e70295a1c7bb928a1c5256ed5d97677bb8f1ed4683b4d1ea3f5b3ff22d5",
+    "data/manifests/split_summary.json": "3da93a922839906985e9877e59d9f0eb123943f2db00299e903d6a3f1c825227",
+    "data/manifests/train.csv": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af",
+    "data/manifests/val.csv": "77a9a2e7827fb541adfce24aa2254364496c679811a13722532b51cbcf167ea9"
+  },
+  "dataset_root": "/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000",
+  "versions": {
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "opencv": "4.14.0",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1"
+  },
+  "gpu": {
+    "compute_capability": [
+      7,
+      5
+    ],
+    "device_name": "Tesla T4"
+  },
+  "tensorflow_build": {
+    "cpu_compiler": "clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.5.1",
+    "cudnn_version": "9",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": false
+  },
+  "deterministic_ops_requested": true,
+  "precision": "float32",
+  "class_weight": null,
+  "test_loader_called": false,
+  "checkpoint": "checkpoints/E01_recovered.keras",
+  "epochs_requested": 25,
+  "validation_images": 1502,
+  "train_batches": 220,
+  "validation_batches": 47,
+  "parameters": {
+    "total": 111335,
+    "trainable": 110887,
+    "non_trainable": 448
+  },
+  "checkpoint_sha256": "0605ce4994deb6ee46bec9534b3799cf590da71747ee46c84fb02ee946b232cd",
+  "recovery": {
+    "interrupted_after_epoch": 18,
+    "resumed_from_epoch": 19,
+    "source_checkpoint_sha256": "0605ce4994deb6ee46bec9534b3799cf590da71747ee46c84fb02ee946b232cd",
+    "source_history_sha256": "17362924b22c8263c156840d4241980e7fe66d85e0f5b132eb12bdb0814ee4f9",
+    "optimizer_iterations_restored": 3960,
+    "starting_learning_rate": 0.00025,
+    "recovery_script_sha256": "d4b07b0941caddd17cc986ec442dbe61e77fd158ac724dcff5ee49abcb071dbd",
+    "original_fit_seconds": null,
+    "resumed_fit_seconds": 1054.1330485160006,
+    "limitation": "Shuffle, augmentation and dropout RNG state not exactly restored; not an uninterrupted run."
+  }
+}

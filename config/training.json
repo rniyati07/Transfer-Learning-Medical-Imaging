@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "baseline": {"architecture": "custom_cnn", "max_epochs": 25, "learning_rate": 0.001, "preprocessing": "standard", "class_weighting": false},
+  "early_stopping_patience": 5,
+  "lr_reduction_patience": 2,
+  "lr_reduction_factor": 0.5,
+  "min_learning_rate": 0.0000001,
+  "monitor": "val_macro_f1",
+  "mode": "max"
+}
