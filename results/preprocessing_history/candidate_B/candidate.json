@@ -1,0 +1,694 @@
+{
+  "checks": {
+    "binary_mask": true,
+    "deterministic": true,
+    "empty_mask": true,
+    "output_shape_dtype": true,
+    "unmasked_pixels_preserved": true
+  },
+  "figure_sha256": {
+    "results/figures/preprocessing_high.png": "c7675381f6a7b20766b6ef5c772c7ce110afbe6dc694240b2d6725a4b0bd779b",
+    "results/figures/preprocessing_low.png": "8f008fc302d04273c551956f8049f4c00a9264da753b29f642b79f09c599728d",
+    "results/figures/preprocessing_middle.png": "460aff84f7c89f258e2fbe3064fb5d33c58400131767089472a93b964e7d8f47"
+  },
+  "images_checked": 84,
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "limitations": [
+    "Mask coverage ranks do not establish hair presence",
+    "Black-hat can mask lesion structures",
+    "Direct resize changes aspect ratio"
+  ],
+  "opencv_version": "4.14.0",
+  "resize_method": "bilinear",
+  "review_records": [
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "akiec",
+      "file_sha256": "ca5a5b67c32ee5213121696ef7e4c622232e8e176db07ce8ec26b91fd12245b7",
+      "group_id": "ISIC_0029141",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0030730",
+      "mask_coverage_pct": 0.06814814814814815,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "akiec",
+      "file_sha256": "ac88481a87c67289c08c3b210faf7fddb65b13c49bea89dd4fea803e51d3c754",
+      "group_id": "ISIC_0028076",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0028314",
+      "mask_coverage_pct": 0.6151851851851852,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "akiec",
+      "file_sha256": "9682942a34bbfd12f1f12ca2c0bafa6ccfe7a38548b8d7dd72edeb71363fe77c",
+      "group_id": "ISIC_0030036",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0031292",
+      "mask_coverage_pct": 1.334814814814815,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "bcc",
+      "file_sha256": "ec2525792fe15bfdf96a75f33d874eb61f046a8c349f59308db47f30aad43589",
+      "group_id": "ISIC_0033054",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0033054",
+      "mask_coverage_pct": 0.004074074074074074,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "bcc",
+      "file_sha256": "09fe759d62aaff21866d2cb8f9b5843ed78c91b2fce933407b19bebeaa4baa05",
+      "group_id": "ISIC_0025266",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0025266",
+      "mask_coverage_pct": 1.1766666666666667,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "bcc",
+      "file_sha256": "444029eb27fcb88406902c5d7bd6f2d2413a1a200bd12775c9241a04058c3bc7",
+      "group_id": "ISIC_0030767",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0032061",
+      "mask_coverage_pct": 7.845555555555555,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "bkl",
+      "file_sha256": "a03a007f3285d214a4d7eaa2e837646f96644f648f7420471cb605716b23fee8",
+      "group_id": "ISIC_0025799",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0025799",
+      "mask_coverage_pct": 0.02148148148148148,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "bkl",
+      "file_sha256": "817686ec43e99964dbb04073f1021112bf10fea4f5e00ff02d905e4231086c51",
+      "group_id": "ISIC_0024786",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0024786",
+      "mask_coverage_pct": 0.36666666666666664,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "bkl",
+      "file_sha256": "a23e79bce5fca331e040217209f9f1dae75e79a7db06fd6c61817fe42617c0da",
+      "group_id": "ISIC_0029836",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0029836",
+      "mask_coverage_pct": 8.468148148148147,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "df",
+      "file_sha256": "5385558c6c44a27dca3f12f33a7d982d577b07631ab0dfbe642f6f829cdfdf3b",
+      "group_id": "ISIC_0024318",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0024318",
+      "mask_coverage_pct": 0.01,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "df",
+      "file_sha256": "4077552f9df27c1a8cc500cb113a6ccf52fca48ba44cc59e8e794d992adc4f53",
+      "group_id": "ISIC_0028926",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0028926",
+      "mask_coverage_pct": 0.2511111111111111,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "df",
+      "file_sha256": "84fc3538487b0b9e212a81d0a4be9aafeac85c63934caf212b375f42b97413b0",
+      "group_id": "ISIC_0024330",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0027188",
+      "mask_coverage_pct": 1.9262962962962964,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "mel",
+      "file_sha256": "dbe0e81e80d26ed25d78574228eca4339399439efbc301dda427916ff904dbbe",
+      "group_id": "ISIC_0032869",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0032869",
+      "mask_coverage_pct": 0.09888888888888889,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "mel",
+      "file_sha256": "36fc0ac85306d715f538e88862d336b851ebbc6344acc1e52f7fd099efcdc1d7",
+      "group_id": "ISIC_0029591",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0030423",
+      "mask_coverage_pct": 1.1381481481481481,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "mel",
+      "file_sha256": "391ba4ee55b84f668a60446235e0dda699555f517b5a6f2e690257aaf876252a",
+      "group_id": "ISIC_0025324",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0025324",
+      "mask_coverage_pct": 2.3044444444444445,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "nv",
+      "file_sha256": "73f90dcb43f31fe4e21a3f53cbff163a8c36adfb8193a5024ec01812f94ee05c",
+      "group_id": "ISIC_0031849",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0031849",
+      "mask_coverage_pct": 0.02,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "nv",
+      "file_sha256": "3569d35c8f891472c5a308034475f01c8da5a091e0970667eb605fec112606ce",
+      "group_id": "ISIC_0032748",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0032748",
+      "mask_coverage_pct": 0.1,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "nv",
+      "file_sha256": "6cfbb35b50e98c0a1c11870e8424c267b33b5077b98599ed3f3024e47ad5e9fe",
+      "group_id": "ISIC_0031320",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0031320",
+      "mask_coverage_pct": 4.524444444444445,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "low",
+      "decision": "pending",
+      "dx": "vasc",
+      "file_sha256": "42ec1b2d3a7061d76756bb5aa608ec5813ce67f372035cfafa6d45959e1a6af2",
+      "group_id": "ISIC_0024706",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0024706",
+      "mask_coverage_pct": 0.008518518518518519,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "middle",
+      "decision": "pending",
+      "dx": "vasc",
+      "file_sha256": "c505ece5b71505768054ad90fc68bdf687d2f1b25ee09a089af65d93a8408afa",
+      "group_id": "ISIC_0033749",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0033749",
+      "mask_coverage_pct": 0.35518518518518516,
+      "notes": ""
+    },
+    {
+      "coverage_rank": "high",
+      "decision": "pending",
+      "dx": "vasc",
+      "file_sha256": "9d129fe9b328138f113b33a60872dd1fcb9e3df0dfb90ce1ce516d995c67e1b8",
+      "group_id": "ISIC_0032557",
+      "hair_visible": "pending",
+      "image_id": "ISIC_0032557",
+      "mask_coverage_pct": 4.654814814814815,
+      "notes": ""
+    }
+  ],
+  "sample_per_class": 12,
+  "sampled": [
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0026729",
+      "mask_coverage_pct": 0.07333333333333333
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0031927",
+      "mask_coverage_pct": 1.0407407407407407
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0030730",
+      "mask_coverage_pct": 0.06814814814814815
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0024575",
+      "mask_coverage_pct": 1.2151851851851851
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0029043",
+      "mask_coverage_pct": 0.37148148148148147
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0028314",
+      "mask_coverage_pct": 0.6151851851851852
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0031292",
+      "mask_coverage_pct": 1.334814814814815
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0027753",
+      "mask_coverage_pct": 0.20703703703703705
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0032238",
+      "mask_coverage_pct": 0.3451851851851852
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0024923",
+      "mask_coverage_pct": 0.25296296296296295
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0033000",
+      "mask_coverage_pct": 1.2825925925925925
+    },
+    {
+      "dx": "akiec",
+      "image_id": "ISIC_0026327",
+      "mask_coverage_pct": 0.8807407407407407
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0029331",
+      "mask_coverage_pct": 0.8814814814814815
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0025266",
+      "mask_coverage_pct": 1.1766666666666667
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0024582",
+      "mask_coverage_pct": 1.9933333333333334
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0032061",
+      "mask_coverage_pct": 7.845555555555555
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0025824",
+      "mask_coverage_pct": 0.03185185185185185
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0029083",
+      "mask_coverage_pct": 0.20629629629629628
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0026350",
+      "mask_coverage_pct": 1.1992592592592592
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0027546",
+      "mask_coverage_pct": 0.18925925925925927
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0028457",
+      "mask_coverage_pct": 0.09074074074074075
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0027704",
+      "mask_coverage_pct": 3.544814814814815
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0033054",
+      "mask_coverage_pct": 0.004074074074074074
+    },
+    {
+      "dx": "bcc",
+      "image_id": "ISIC_0025467",
+      "mask_coverage_pct": 3.9651851851851854
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0029836",
+      "mask_coverage_pct": 8.468148148148147
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0025627",
+      "mask_coverage_pct": 0.08888888888888889
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0028200",
+      "mask_coverage_pct": 3.9788888888888887
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0031200",
+      "mask_coverage_pct": 0.1574074074074074
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0030276",
+      "mask_coverage_pct": 5.676296296296297
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0025366",
+      "mask_coverage_pct": 0.030740740740740742
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0025005",
+      "mask_coverage_pct": 0.26555555555555554
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0025799",
+      "mask_coverage_pct": 0.02148148148148148
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0028876",
+      "mask_coverage_pct": 1.7222222222222223
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0031223",
+      "mask_coverage_pct": 0.25074074074074076
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0024786",
+      "mask_coverage_pct": 0.36666666666666664
+    },
+    {
+      "dx": "bkl",
+      "image_id": "ISIC_0032358",
+      "mask_coverage_pct": 0.41333333333333333
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0028926",
+      "mask_coverage_pct": 0.2511111111111111
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0024318",
+      "mask_coverage_pct": 0.01
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0027188",
+      "mask_coverage_pct": 1.9262962962962964
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0029039",
+      "mask_coverage_pct": 0.10629629629629629
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0027008",
+      "mask_coverage_pct": 0.5666666666666667
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0028735",
+      "mask_coverage_pct": 1.0277777777777777
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0025594",
+      "mask_coverage_pct": 0.21037037037037037
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0033780",
+      "mask_coverage_pct": 0.028888888888888888
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0024845",
+      "mask_coverage_pct": 0.9407407407407408
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0025668",
+      "mask_coverage_pct": 0.4114814814814815
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0030579",
+      "mask_coverage_pct": 0.11592592592592593
+    },
+    {
+      "dx": "df",
+      "image_id": "ISIC_0029177",
+      "mask_coverage_pct": 0.032962962962962965
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0033653",
+      "mask_coverage_pct": 0.727037037037037
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0033487",
+      "mask_coverage_pct": 0.35962962962962963
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0025303",
+      "mask_coverage_pct": 1.9903703703703703
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0032684",
+      "mask_coverage_pct": 0.19925925925925925
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0025324",
+      "mask_coverage_pct": 2.3044444444444445
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0034046",
+      "mask_coverage_pct": 0.337037037037037
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0030423",
+      "mask_coverage_pct": 1.1381481481481481
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0033611",
+      "mask_coverage_pct": 0.9155555555555556
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0032869",
+      "mask_coverage_pct": 0.09888888888888889
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0033269",
+      "mask_coverage_pct": 1.4592592592592593
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0025317",
+      "mask_coverage_pct": 1.8685185185185185
+    },
+    {
+      "dx": "mel",
+      "image_id": "ISIC_0028878",
+      "mask_coverage_pct": 1.468888888888889
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0027849",
+      "mask_coverage_pct": 0.2588888888888889
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0029442",
+      "mask_coverage_pct": 0.044814814814814814
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0031849",
+      "mask_coverage_pct": 0.02
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0029498",
+      "mask_coverage_pct": 0.20407407407407407
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0032748",
+      "mask_coverage_pct": 0.1
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0032091",
+      "mask_coverage_pct": 0.10296296296296296
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0025459",
+      "mask_coverage_pct": 0.08259259259259259
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0029960",
+      "mask_coverage_pct": 0.02666666666666667
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0029077",
+      "mask_coverage_pct": 0.023703703703703703
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0025371",
+      "mask_coverage_pct": 0.0811111111111111
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0033132",
+      "mask_coverage_pct": 0.2162962962962963
+    },
+    {
+      "dx": "nv",
+      "image_id": "ISIC_0031320",
+      "mask_coverage_pct": 4.524444444444445
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0032557",
+      "mask_coverage_pct": 4.654814814814815
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0025321",
+      "mask_coverage_pct": 0.6337037037037037
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0024706",
+      "mask_coverage_pct": 0.008518518518518519
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0033749",
+      "mask_coverage_pct": 0.35518518518518516
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0032076",
+      "mask_coverage_pct": 0.9214814814814815
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0031901",
+      "mask_coverage_pct": 0.3322222222222222
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0027563",
+      "mask_coverage_pct": 0.06962962962962962
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0029439",
+      "mask_coverage_pct": 0.015185185185185185
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0033450",
+      "mask_coverage_pct": 0.43777777777777777
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0025425",
+      "mask_coverage_pct": 2.9762962962962964
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0032692",
+      "mask_coverage_pct": 0.045925925925925926
+    },
+    {
+      "dx": "vasc",
+      "image_id": "ISIC_0029514",
+      "mask_coverage_pct": 0.03962962962962963
+    }
+  ],
+  "seed": 42,
+  "settings": {
+    "inpaint_method": "telea",
+    "inpaint_radius": 3.0,
+    "kernel_shape": "ellipse",
+    "kernel_size": 9,
+    "threshold": 25
+  },
+  "stage": "4_preview",
+  "status": "REVIEW_REQUIRED",
+  "train_manifest_sha256": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af"
+}

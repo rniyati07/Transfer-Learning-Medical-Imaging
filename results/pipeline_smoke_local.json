@@ -1,0 +1,80 @@
+{
+  "stage": "5_pipeline_smoke",
+  "status": "PASSED",
+  "environment": "local",
+  "tensorflow": "2.21.0",
+  "opencv": "4.14.0",
+  "batch_size": 32,
+  "train_images": 7009,
+  "validation_images": 1502,
+  "manifest_sha256": {
+    "train": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af",
+    "val": "77a9a2e7827fb541adfce24aa2254364496c679811a13722532b51cbcf167ea9"
+  },
+  "preprocessing_config_sha256": "0aa485efa29af7dd10f3eadd6197000463b26dcd43e92380feb3e920fe0cbb16",
+  "pipeline_config_sha256": "ed7d7c720fcbdd184e9be1c810ed0f5775e7a44cd9b9c0efa22684a00d2e9f94",
+  "normalization_endpoints_verified": true,
+  "test_loader_not_called": true,
+  "training_test_guard_verified": true,
+  "class_weights": {
+    "0": 4.278998778998779,
+    "1": 2.7432485322896283,
+    "2": 1.3227023966786187,
+    "3": 12.674502712477397,
+    "4": 1.2594788858939803,
+    "5": 0.2143162915851272,
+    "6": 9.357810413885181
+  },
+  "modes": {
+    "standard": {
+      "train_shape": [
+        32,
+        224,
+        224,
+        3
+      ],
+      "validation_shape": [
+        32,
+        224,
+        224,
+        3
+      ],
+      "train_batches": 220,
+      "validation_batches": 47,
+      "train_batch_range": [
+        0.0,
+        248.703125
+      ],
+      "validation_batch_range": [
+        0.0,
+        255.0
+      ],
+      "validation_order_and_unaugmented_pixels_verified": true
+    },
+    "hair_removal": {
+      "train_shape": [
+        32,
+        224,
+        224,
+        3
+      ],
+      "validation_shape": [
+        32,
+        224,
+        224,
+        3
+      ],
+      "train_batches": 220,
+      "validation_batches": 47,
+      "train_batch_range": [
+        0.0,
+        248.703125
+      ],
+      "validation_batch_range": [
+        0.0,
+        255.0
+      ],
+      "validation_order_and_unaugmented_pixels_verified": true
+    }
+  }
+}

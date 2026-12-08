@@ -1,0 +1,54 @@
+{
+  "candidate_sha256": "3bb30bc7f67a971494da77a00ea979524bb2a933835507ee2ed57fa2a3a549d9",
+  "checks": {
+    "binary_mask": true,
+    "deterministic": true,
+    "empty_mask": true,
+    "output_shape_dtype": true,
+    "reviewed_training_images": 21,
+    "unmasked_pixels_preserved": true,
+    "visual_review_complete": true
+  },
+  "figures": {
+    "results/figures/preprocessing_high.png": "b1a77dacaf21ddc04a72244d0fe2d42087e0f167d91acd5b5e42d5276bc0036a",
+    "results/figures/preprocessing_low.png": "3169f661f22be73e3ba9664e84e7614e1622c619e8cb644dedb019f625dc1fa3",
+    "results/figures/preprocessing_middle.png": "3b437103f0c25423a4226687376cbe23ba288c6fb40ec13d998d9a5cbfabe2b1"
+  },
+  "hair_removal": {
+    "inpaint_method": "telea",
+    "inpaint_radius": 3.0,
+    "kernel_shape": "ellipse",
+    "kernel_size": 9,
+    "line_filter_length": 11,
+    "mode": "hair_removal",
+    "threshold": 25
+  },
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "limitations": [
+    "Mask coverage ranks do not establish hair presence",
+    "Black-hat can mask lesion structures",
+    "Direct resize changes aspect ratio",
+    "Inpainting estimates pixels; no claim of restored tissue",
+    "Visual acceptance does not establish classification benefit; E07 measures it"
+  ],
+  "opencv_version": "4.14.0",
+  "output_dtype": "uint8",
+  "output_range": [
+    0,
+    255
+  ],
+  "preprocessing_source_sha256": "29f8fa0d46bc26ad2c066a3a6c374d7593eef0d4bcce16b8a752a2a475f48a93",
+  "resize_method": "bilinear",
+  "review_sha256": "7e2c437dfebaa62537ec0e255e48f96124d18cad421042b5a7ee8c62d9f3d490",
+  "seed": 42,
+  "stage": "4_medical_preprocessing",
+  "standard": {
+    "mode": "standard"
+  },
+  "status": "PASSED",
+  "train_manifest_sha256": "aab1fc2dc32189a0383350151047afa837b06343d5cf9f9f6e93e1d9d4d1f4af"
+}

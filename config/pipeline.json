@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "batch_size": 32,
+  "fallback_batch_size": 16,
+  "parallel_calls": 2,
+  "prefetch_batches": 1,
+  "shuffle_buffer": 7009,
+  "augmentation": {
+    "rotation_degrees": 15,
+    "zoom_fraction": 0.1,
+    "translation_fraction": 0.05,
+    "fill_mode": "reflect",
+    "interpolation": "bilinear",
+    "horizontal_flip": true,
+    "vertical_flip": true
+  },
+  "normalization_location": "model",
+  "input_range": [0, 255],
+  "input_dtype": "float32"
+}
