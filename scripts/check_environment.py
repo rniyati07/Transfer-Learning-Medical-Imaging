@@ -29,6 +29,18 @@ def require(condition, message):
         raise RuntimeError(message)
 
 
+def same_device(expected, actual):
+    """Compare TensorFlow device type and index, not raw device strings."""
+    import tensorflow as tf
+
+    expected_spec = tf.DeviceSpec.from_string(expected)
+    actual_spec = tf.DeviceSpec.from_string(actual)
+    return (
+        expected_spec.device_type == actual_spec.device_type
+        and expected_spec.device_index == actual_spec.device_index
+    )
+
+
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -100,7 +112,7 @@ def main():
         with tf.device(device):
             value = tf.matmul(tf.constant([[1.0, 2.0]]), tf.constant([[3.0], [4.0]]))
             np.testing.assert_allclose(value.numpy(), [[11.0]])
-            require(device in value.device, f"Tensor executed on unexpected device: {value.device}")
+            require(same_device(device, value.device), f"Tensor executed on unexpected device: {value.device}")
         passed("tensor_execution", {"result": value.numpy().tolist(), "device": value.device})
         # OpenCV synthetic RGB operation, independent of medical preprocessing.
         image = np.zeros((16, 16, 3), dtype=np.uint8)
@@ -129,7 +141,7 @@ def main():
             require(predictions.shape == (8, 7) and np.isfinite(predictions).all(), "Invalid model output")
             np.testing.assert_allclose(predictions.sum(axis=1), 1.0, atol=1e-5)
             weight_device = model.trainable_weights[0].value.device
-            require(device in weight_device, f"Unexpected model weight device: {weight_device}")
+            require(same_device(device, weight_device), f"Unexpected model weight device: {weight_device}")
         passed("synthetic_training", {"loss": float(losses[-1]), "prediction_shape": list(predictions.shape), "weight_device": weight_device})
 
         model_path = ROOT / "results" / "smoke" / f"{args.runtime}_smoke.keras"
