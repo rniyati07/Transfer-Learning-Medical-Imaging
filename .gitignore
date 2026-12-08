@@ -1,0 +1,26 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials and editor settings
+.env
+.env.*
+!.env.example
+kaggle.json
+.vscode/
+
+# Raw dataset and large model artifacts
+/data/raw/
+/checkpoints/
+*.keras
+*.h5
+*.ckpt*
+/results/smoke/
+
+# OS files
+.DS_Store
+Thumbs.db

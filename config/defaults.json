@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "paths": {
+    "dataset_root": "data/raw",
+    "kaggle_dataset_root": "/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000",
+    "manifests": "data/manifests",
+    "checkpoints": "checkpoints",
+    "results": "results"
+  },
+  "dataset": {
+    "name": "HAM10000",
+    "metadata_filename": "HAM10000_metadata.csv",
+    "class_mapping": {"akiec": 0, "bcc": 1, "bkl": 2, "df": 3, "mel": 4, "nv": 5, "vasc": 6},
+    "split_ratios": {"train": 0.70, "val": 0.15, "test": 0.15},
+    "grouping": "resolved_lesion_duplicate_group"
+  },
+  "input": {"height": 224, "width": 224, "channels": 3, "dtype": "float32"},
+  "preprocessing": {
+    "mode": "standard",
+    "resize_method": "bilinear",
+    "hair_removal": {"kernel_shape": null, "kernel_size": null, "threshold": null, "inpaint_radius": null, "inpaint_method": null}
+  },
+  "augmentation": {
+    "training_only": true,
+    "horizontal_flip": true,
+    "vertical_flip": true,
+    "rotation_degrees": 15,
+    "zoom_fraction": 0.10,
+    "translation_fraction": 0.05,
+    "color_jitter": false
+  },
+  "models": {
+    "custom_cnn": {"filters": [32, 64, 128], "normalization": "zero_to_one"},
+    "mobilenetv2": {"weights": "imagenet", "normalization": "minus_one_to_one", "fine_tune_blocks": null},
+    "efficientnetb0": {"weights": "imagenet", "normalization": "builtin_raw_0_255", "fine_tune_blocks": null},
+    "head": {"dense_units": 128, "dropout": 0.3, "num_classes": 7}
+  },
+  "training": {
+    "optimizer": "adam",
+    "loss": "sparse_categorical_crossentropy",
+    "batch_size": 32,
+    "fallback_batch_size": 16,
+    "baseline_max_epochs": 25,
+    "frozen_max_epochs": 15,
+    "fine_tuning_max_epochs": 15,
+    "initial_learning_rate": 0.001,
+    "fine_tuning_learning_rate": 0.00001,
+    "early_stopping_patience": 5,
+    "lr_reduction_patience": 2,
+    "lr_reduction_factor": null,
+    "min_learning_rate": null,
+    "checkpoint_monitor": "val_macro_f1",
+    "checkpoint_mode": "max",
+    "class_weighting": false,
+    "freeze_backbone_batchnorm": true
+  },
+  "runtime": {"local_device": "cpu", "primary_cloud": "kaggle", "backup_cloud": "colab", "cloud_gpu_index": 0},
+  "evaluation": {"selection_metric": "macro_f1", "tie_breakers": ["balanced_accuracy", "earlier_experiment_id"], "test_policy": "baseline_and_locked_final_only"}
+}
